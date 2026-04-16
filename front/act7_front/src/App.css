@@ -1,0 +1,111 @@
+.app {
+  min-height: 100vh;
+  width: min(980px, 92%);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.subtitle {
+  margin: 0.4rem 0 1.2rem;
+  color: #4d5b74;
+}
+
+.status-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  border: 1px solid #9cb0d4;
+  background: #edf3ff;
+  color: #17346c;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+.badge.loading {
+  border-color: #d5a400;
+  background: #fff6d8;
+  color: #553a00;
+}
+
+.error {
+  background: #ffe9e9;
+  border: 1px solid #f3a9a9;
+  color: #8d1f1f;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.6rem;
+}
+
+.arena {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  gap: 1.1rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d8e0ef;
+  border-radius: 1rem;
+  padding: 1.1rem;
+  box-shadow: 0 8px 25px rgba(24, 47, 98, 0.08);
+}
+
+.card h2 {
+  margin: 0;
+}
+
+.hp {
+  margin: 0.6rem 0;
+  font-weight: 600;
+}
+
+.bar {
+  width: 100%;
+  height: 12px;
+  background: #e6edf9;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #08a54d 0%, #57c80a 100%);
+  transition: width 0.25s ease;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 0.7rem;
+  background: #204c9a;
+  color: #fff;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+button:not(:disabled):hover {
+  background: #173a77;
+}
+
+@media (max-width: 700px) {
+  .arena {
+    grid-template-columns: 1fr;
+  }
+}

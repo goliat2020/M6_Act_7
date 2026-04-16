@@ -1,0 +1,6 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, #f8fbff 0%, #eaf1ff 45%, #dde9ff 100%);
+  color: #10233f;
+}

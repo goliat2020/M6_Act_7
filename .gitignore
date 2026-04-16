@@ -1,0 +1,62 @@
+# ==============================
+# Act7 Monorepo Root .gitignore
+# ==============================
+
+# ------------------------------
+# Sensitive files and credentials
+# ------------------------------
+# Firebase / GCP service accounts
+**/firebase-service-account.json
+**/*service-account*.json
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Common secret/key material
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+
+# Optional local Spring overrides
+**/application-local.properties
+**/application-secrets.properties
+
+# ------------------------------
+# Java / Maven (backend)
+# ------------------------------
+**/target/
+**/build/
+
+# ------------------------------
+# Node / Vite (frontend)
+# ------------------------------
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# ------------------------------
+# Logs
+# ------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------
+# IDE / OS files
+# ------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
